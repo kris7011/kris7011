@@ -12,7 +12,7 @@ The projects below are public portfolio projects that complement my professional
 
 ---
 
-## Start here — four projects to review
+## Start here - four projects to review
 
 These public portfolio projects can be evaluated from screenshots, architecture notes and tests **without installing anything**. Each has a documented way to run the demo locally with free tools; no paid hosting is required.
 
