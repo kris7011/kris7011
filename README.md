@@ -12,14 +12,13 @@ The projects below are public portfolio projects that complement my professional
 
 ---
 
-## Start here - four projects to review
+## Start here - three projects to review
 
 These public portfolio projects can be evaluated from screenshots, architecture notes and tests **without installing anything**. Each has a documented way to run the demo locally with free tools; no paid hosting is required.
 
 | Project | Engineering focus | Review and run locally |
 | --- | --- | --- |
 | **[Room Booking](https://github.com/kris7011/meeting-room-booking)** | .NET 10 + Angular, Microsoft Entra ID, multi-tenant security, concurrency and idempotent booking | [Reviewer guide](https://github.com/kris7011/meeting-room-booking/blob/main/docs/REVIEWER_GUIDE.md) · [Web screenshot](https://github.com/kris7011/meeting-room-booking/blob/main/docs/images/angular-demo.png) · [Mobile client](https://github.com/kris7011/room-booking-mobile) |
-| **[Azure Platform Fabric](https://github.com/kris7011/azure-platform-fabric)** | Rust + React, CQRS/event sourcing, durable execution, offline Azure planning, governance and observability | [Architecture](https://github.com/kris7011/azure-platform-fabric/blob/main/docs/architecture.md) · [Portal screenshot](https://github.com/kris7011/azure-platform-fabric/blob/main/docs/images/portal-catalog.png) · [Engineering review](https://github.com/kris7011/azure-platform-fabric/blob/main/docs/engineering-review.md) |
 | **[ShiftPlanner API](https://github.com/kris7011/shift-planner-api)** | .NET 10 + React, Clean Architecture, explainable scheduling rules, CSV import and tests | [Reviewer guide](https://github.com/kris7011/shift-planner-api/blob/main/docs/REVIEWER_GUIDE.md) · [Dashboard screenshot](https://github.com/kris7011/shift-planner-api/blob/main/docs/images/overview-status.png) |
 | **[CommerceFlow](https://github.com/kris7011/commerce-flow)** | Node.js + TypeScript, event-driven services, RabbitMQ/PostgreSQL, transactional outbox and recovery | [Reviewer guide](https://github.com/kris7011/commerce-flow/blob/main/docs/REVIEWER_GUIDE.md) · [Order timeline screenshot](https://github.com/kris7011/commerce-flow/blob/main/docs/assets/order-timeline.png) |
 
@@ -39,7 +38,6 @@ These public portfolio projects can be evaluated from screenshots, architecture 
 | **Architecture** | Clean Architecture, ports and adapters, feature folders, event-driven architecture, multi-tenant isolation, Architecture Decision Records |
 | **Testing** | xUnit, `WebApplicationFactory` integration tests, Vitest, Playwright, pytest, Flutter widget and integration tests, Catch2, failure-mode and concurrency tests against real infrastructure |
 | **CI/CD and cloud** | GitHub Actions, Docker, GitHub Container Registry, Azure App Service, Azure Static Web Apps |
-| **Platform engineering (portfolio)** | Rust, Axum, Tokio, SQLx, CQRS, event sourcing, Azure Bicep (offline), local governance and FinOps, OpenTelemetry, Prometheus, Grafana, MCP |
 | **Also** | Node.js, Python, FastAPI, Dart, C++20, C17, CMake, Linux |
 
 ---
@@ -49,7 +47,6 @@ These public portfolio projects can be evaluated from screenshots, architecture 
 | Project | Focus | Main stack | Status |
 |---|---|---|---|
 | [Room Booking](https://github.com/kris7011/meeting-room-booking) ([mobile](https://github.com/kris7011/room-booking-mobile)) | Multi-tenant room booking with Microsoft sign-in | C#/.NET 10, EF Core, Angular 21, React Native / Expo | Complete |
-| [Azure Platform Fabric](https://github.com/kris7011/azure-platform-fabric) | Local internal developer platform with event-sourced workload intent and offline Azure planning | Rust, PostgreSQL, React, TypeScript, Bicep, OpenTelemetry | Complete within documented local scope |
 | [CommerceFlow](https://github.com/kris7011/commerce-flow) | Reliable messaging between microservices | TypeScript, Node.js, RabbitMQ, PostgreSQL | Released, extended after v1.0.0 |
 | [GridFlex EMS](https://github.com/kris7011/gridflex-ems) | ASP.NET Core API driving a native C++ controller | C#/.NET 10, C++20, C, Python, Docker | Released, extended after v1.0.0 |
 | [ShiftPlanner API](https://github.com/kris7011/shift-planner-api) | Explainable, rule-based workforce scheduling | C#/.NET 10, EF Core, React | Working portfolio version |
@@ -71,19 +68,6 @@ A multi-tenant meeting room booking platform in two repositories: the [ASP.NET C
 - **Tested:** 441 backend integration tests, 31 Angular tests, 506 mobile unit tests and 38 Playwright end-to-end tests of the mobile web build against the real API. The Android development build was checked by hand on a real device.
 
 *Scope:* development builds only, no app store release. E-mail (External ID) users cannot accept invitations by design, and iOS sign-in is implemented but not tried on a device.
-
-### [Azure Platform Fabric](https://github.com/kris7011/azure-platform-fabric)
-
-`Rust` `Axum` `Tokio` `SQLx` `PostgreSQL` `React` `TypeScript` `Bicep` `OpenTelemetry` `MCP`
-
-A local internal developer platform that accepts declarative YAML workload intent, records it as events and processes it through durable execution jobs. A developer portal and a read-only MCP server share the same API.
-
-- **Reliable state changes:** CQRS, event sourcing, optimistic concurrency, idempotent command receipts and a transactional outbox. Worker leases, fencing, retries and dead-letter recovery protect one logical local effect despite at-least-once delivery.
-- **Azure platform design:** offline Bicep landing zones, hub-and-spoke networking, scoped RBAC, Entra-format token validation with local identities, policy-bound approvals, candidate compliance mappings and synthetic FinOps.
-- **Operations and developer experience:** OpenTelemetry, Prometheus, Tempo, Grafana, tested recovery workflows, a React portal and bounded advisory assistance with twelve read-only MCP tools.
-- **Verification:** 224 Rust tests (including 61 PostgreSQL tests), 80 portal component tests, 72 browser test runs across Chromium, Firefox and WebKit, and 13 recovery-tool tests. The final [engineering review](https://github.com/kris7011/azure-platform-fabric/blob/main/docs/engineering-review.md) and [main CI run](https://github.com/kris7011/azure-platform-fabric/actions/runs/46642041271) record the evidence.
-
-*Scope:* AI-assisted portfolio implementation. Azure deployment, live Entra sign-in, actual cloud billing and real-model execution are not verified; PIM and federation are documented designs, not live integrations. No paid cloud or AI subscription is required for the local demo.
 
 ### [CommerceFlow](https://github.com/kris7011/commerce-flow)
 
